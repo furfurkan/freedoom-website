@@ -1,0 +1,28 @@
+body{
+    background-color: white;
+}
+
+.menu a{
+    padding: 0 10px;
+    border-right: 1px solid black;
+}
+
+.menu a:last-child{
+    border-right: none;
+}
+
+a:link{
+    color: black;
+}
+
+a:hover{
+    color: grey;
+}
+
+a:active{
+    color: green;
+}
+
+a:visited{
+    color: darkgray;
+}

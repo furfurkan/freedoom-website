@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="design.css" type="text/css">
+    <link rel="icon" href="picture/favicon.png" type="image/png">
+    <title>Homepage | Social Media | Posts | Subs | Groups | Favorites</title>
+</head>
+<body>
+    <form type="hidden" name="hiddenForm" value="value"></form>
+    <audio controls autoplay loop muted>
+        <source src="/sound/silentnight.mp3">
+        <source src="/sound/silentnight.webm">
+        <source src="/sound/silentnight.ogg">
+    </audio><br>
+    <a href="support.html">Suggestions & Complaints</a>
+    <a href="#userPassword">Sign In</a>
+    <a href="#userPassword">Sign Up</a>
+    <form>
+        <fieldset>
+            <legend>Password</legend>
+            <label for="userPassword">Your Password</label>
+            <input type="password" name="userPassword" id="userPassword">
+        </fieldset>
+    </form>
+    <header>
+    <figure>
+        <button type="button"><img src="picture/dark-light.png"></button>
+    </figure>
+    <img src="picture/logo-black.png" height="160" width="160" title="Design by Freepik" alt="Freedoom Logo"/>
+    <h1 style="color: black;font-size: 80px;">Freedoom</h1>
+    <nav class="menu">
+        <a href="profile.html">Profile</a>
+        <a href="friends.html">Friends</a>
+        <a href="message.html">Message</a>
+        <a href="notificitions.html">Notifications</a>
+    </nav>
+    </header>
+    <!--Users' subscriptions and groups will be separated into side menus-->
+    <hr>
+    <aside>
+        <nav>
+            <h2>Subs</h2>
+            <ul>
+                <li><a href="#">User 1</a></li>
+                <li><a href="#">User 2</a></li>
+                <li><a href="#">User 3</a></li>
+            </ul>
+        </nav>
+        <nav>
+            <h2>Groups</h2>
+            <ul>
+                <li><a href="#">Group 1</a></li>
+                <li><a href="#">Group 2</a></li>
+                <li><a href="#">Group 3</a></li>
+            </ul>
+        </nav>
+    </aside>
+    <hr>
+    <article>
+        <nav class="menu">
+            <div>
+        <a href="#all">All Posts</a>
+        <a href="#subs">Subscriptions</a>
+        <a href="#groups">Groups</a>
+        <a href="#favorites">Favorites</a>
+        <a href="#friends">Friends</a>
+            </div>
+        </nav>
+        <form name="userPicturepost" action="" method="post" enctype="multipart/form-data">
+            <input type="file" name="file"><br>
+        </form>
+        <form name="userPosts" action="" method="post">
+            <input type="text" name="username" size="30" minlength="3" maxlength="30" placeholder="Username Create" required autocomplete="on"><br>
+            <textarea name="sendPost" rows="10" cols="61" minlength="10" maxlength="1500" placeholder="Send Post. 1500 Character Limit." required></textarea><br>
+            <select name="postCategories" size="1">
+                <optgroup label="Games">
+                    <option value="videoGames">Video Games</option>
+                    <option>Tabletop Games</option>
+                    <option>Roleplaying Games</option>
+                </optgroup>
+                <optgroup label="News">
+                    <option>Wars</option>
+                    <option>Politics</option>
+                    <option>Agenda</option>
+                </optgroup>
+            </select>
+            <select name="groupPostCategories" size="1">
+                <option value="noneGroup">None</option>
+                <option value="groupOne">Group 1</option>
+                <option value="groupTwo">Group 2</option>
+                <option value="groupThree">Group 3</option>
+            </select><br>
+            <input type="reset" value="Cancel">
+            <input type="submit" value="Send">
+        </form>
+        <h2 id="all">All Posts</h2>
+        <h2 id="subs">Subscriptions</h2>
+        <h2 id="groups">Groups</h2>
+        <h2 id="favorites">Favorites</h2>
+        <h2 id="friends">Friends</h2>
+    </article>
+    <hr>
+    <footer>
+        <p>&copy; 2026 Freedoom. All rights reserved.</p>
+    </footer>
+</body>
+</html>
